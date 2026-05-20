@@ -1,0 +1,42 @@
+algoritmo "nota_aluno"
+
+var
+  nota_1, nota_2, aproveitamento, media: real
+  nome: caracter
+
+inicio
+  escreval("---------------------")
+  escreval("ESCOLA DEVS APRENDIZ")
+  escreval("---------------------")
+  escreval("Digite seu nome: ")
+  leia(nome)
+  escreval("Bem vindo(a) ", nome, ", vamos calcular sua média e mostrar seu aproveitamento!")
+  escreval("Informe sua primeira nota: ")
+  leia(nota_1)
+  escreval("Informe sua segunda nota: ")
+  leia(nota_2)
+
+  media <- (nota_1 + nota_2) / 2
+
+  escreval("------------------------")
+  escreval("MÉDIA: ", media,)
+
+  se (media < 0) ou (media > 10) entao
+    escreval("Aproveitamento inválido!")
+  senao
+    se media <= 4.9 entao
+      escreval("APROVEITAMENTO: D")
+    senao
+      se media < 7.0 entao
+        escreval("APROVEITAMENTO: C")
+      senao
+        se media <= 8.9 entao
+          escreval("APROVEITAMENTO: B")
+        senao
+          escreval("APROVEITAMENTO: A")
+        fimse
+      fimse
+    fimse
+  fimse
+  escreval("------------------------")
+fimalgoritmo

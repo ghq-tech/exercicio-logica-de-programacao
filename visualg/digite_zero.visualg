@@ -1,0 +1,20 @@
+algoritmo "digite_zero"
+
+var
+  cont, valor: inteiro
+
+inicio
+
+  cont <- 0
+  valor <- 1
+  Enquanto (valor <> 0) faca
+      escreva("Digite um número: ")
+      leia(valor)
+      escreval(valor)
+      cont <- cont + 1
+  fimenquanto
+  cont <- cont - 1 
+  escreval("Fim do programa!")
+  escreva("Foram digitados ", cont , " números no total!")
+
+fimalgoritmo

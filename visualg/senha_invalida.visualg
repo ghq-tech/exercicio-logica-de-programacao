@@ -1,0 +1,23 @@
+algoritmo "senha_invalida"
+
+var
+
+  pass: caracter
+
+inicio
+
+  escreval("------------------------")
+  escreval("     DIGITE A SENHA     ")
+  escreval("------------------------")
+
+    repita 
+      escreval("Password: ")
+      leia(pass)
+      se pass <> "1234" entao
+        escreval("Senha inválida!")
+      fimse
+    ate (pass = "1234")
+
+    escreval("Acesso liberado!")
+
+fimalgoritmo
