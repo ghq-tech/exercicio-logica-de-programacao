@@ -1,3 +1,4 @@
+{ Solicita senha ao usuario repetidamente ate digitar 1234 — usa estrutura REPITA/ATE }
 algoritmo "senha_invalida"
 
 var
@@ -10,14 +11,14 @@ inicio
   escreval("     DIGITE A SENHA     ")
   escreval("------------------------")
 
-    repita 
-      escreval("Password: ")
-      leia(pass)
-      se pass <> "1234" entao
-        escreval("Senha inválida!")
-      fimse
-    ate (pass = "1234")
+  repita
+    escreval("Password: ")
+    leia(pass)
+    se pass <> "1234" entao
+      escreval("Senha inválida!")
+    fimse
+  ate (pass = "1234")
 
-    escreval("Acesso liberado!")
+  escreval("Acesso liberado!")
 
 fimalgoritmo

@@ -1,3 +1,4 @@
+{ Exibe todos os numeros pares de 2 a 20 usando estrutura PARA com passo 2 }
 algoritmo "contandor_par"
 
 var
@@ -8,11 +9,12 @@ inicio
   escreval("-----------------------------------")
   escreval("    CONTADOR DE NÚMEROS PARES      ")
   escreval("-----------------------------------")
-  
+
   para i de 1 ate 20 faca
-  se (i mod 2 = 0) entao
-    escreval(i " é par!")
-  fimse
+    se (i mod 2 = 0) entao
+      escreval(i " é par!")
+    fimse
   fimpara
 
 fimalgoritmo
+
